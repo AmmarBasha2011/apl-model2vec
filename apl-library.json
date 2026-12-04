@@ -1,0 +1,20 @@
+{
+  "name": "model2vec",
+  "package": "model2vec",
+  "version": "1.0.0",
+  "title": "مكتبة model2vec — مكتبة model2vec للغة APL للغة APL",
+  "description": "مكتبة model2vec للغة APL. كلمات عربية للغة APL تلف حزمة model2vec.",
+  "entry": "model2vec_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "model2vec"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "model2vec"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-model2vec"
+}
