@@ -1,3 +1,5 @@
+Last updated: 2026-12-04
+
 # مكتبة model2vec للغة APL
 
 مكتبة model2vec للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `model2vec`.
